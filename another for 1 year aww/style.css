@@ -1,0 +1,44 @@
+body {
+    background: #fdfaf6; /* Soft elegant cream */
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 40px;
+    width: 100%;
+    max-width: 1000px;
+}
+
+.frame {
+    background: white;
+    padding: 12px;
+    border-radius: 15px; /* Elegant rounded corners */
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08); /* Soft floating shadow */
+    transition: transform 0.4s ease;
+    cursor: pointer;
+}
+
+.frame:hover {
+    transform: translateY(-10px) rotate(2deg);
+}
+
+.img-holder {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    background: #f0ece2;
+    border-radius: 10px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.img-holder img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
